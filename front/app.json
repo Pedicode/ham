@@ -1,0 +1,110 @@
+{
+  "expo": {
+    "name": "ham",
+    "slug": "ham",
+    "owner": "hydroalvand",
+    "description": "سامانه هوشمند هیدروالوند",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "HAM",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hydroalvand.ham",
+      "infoPlist": {
+        "ExpoLocalization_supportsRTL": true,
+        "ExpoLocalization_forcesRTL": true
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.hydroalvand.ham",
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "installAPK": true
+    },
+    "androidVersionName": "1.0.0",
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "config": {
+        "notification": {
+          "vapidPublicKey": "BC1Jcmk_pD1-S8tP_-zHUzvNZxIlj01FaLz_VCzu-jjJly0f8oMb8ECzUJLyrv3qFZ0Qat9jb8V27_Xl2Syea-s"
+        }
+      },
+      "favicon": "./assets/images/favicon.png",
+      "manifest": {
+        "start_url": "/",
+        "display": "standalone",
+        "short_name": "ham",
+        "name": "HAM - سامانه هوشمند هیدروالوند",
+        "description": "نرم‌افزار هوشمند برای مدیریت سیستم هیدروالوند",
+        "background_color": "#ffffff",
+        "theme_color": "#ffffff"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends."
+        }
+      ],
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true,
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to access your Face ID biometric data."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/splash-icon.png",
+          "color": "#ffffff",
+          "defaultChannel": "default",
+          "sounds": ["./assets/not.wav"],
+          "enableBackgroundRemoteNotifications": true
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "extra": {
+      "websiteUrl": "https://hamfix.ir/",
+      "supportsRTL": true,
+      "forcesRTL": true,
+      "router": {},
+      "eas": {
+        "projectId": "c501b3da-d062-4dbf-af4b-b88d94d292a5"
+      }
+    },
+    "runAfterInstall": ["expo-router/build", "expo-router/doctor"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "packagerOpts": {
+      "config": "./metro.config.js"
+    }
+  }
+}
